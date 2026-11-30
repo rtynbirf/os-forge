@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/os-forge"><img src="banner.png" width="100%" alt="os-forge — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/os-forge@main/repo-muse.svg" width="100%" alt="Муза os-forge: мастерская КУЗНЯ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 64 | 11 | 75 | 2026-11-28 | 1 |
+| 69 | 14 | 88 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# os-forge
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/os-forge"><img src="banner.png" width="100%" alt="os-forge — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # os-forge
 
